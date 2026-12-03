@@ -43,8 +43,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
       - name: Lint PHP
-        uses: >-  # v9.7.2
-          overtrue/phplint@f9d3fb3c6b6af49fce0fa8d712da1c38da41fe65
+        uses: >-  # v9.8.3
+          overtrue/phplint@47af9f81a55d48ca1123c589b5f12c9b2d4766d6
 
   composer-validation:
     name: Composer validation
